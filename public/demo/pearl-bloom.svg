@@ -1,0 +1,43 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" rx="56" fill="url(#bg)"/>
+  <circle cx="214" cy="196" r="152" fill="#FFF8FD" fill-opacity="0.78"/>
+  <circle cx="714" cy="250" r="168" fill="#E8E9FF" fill-opacity="0.6"/>
+  <circle cx="480" cy="838" r="232" fill="#FFE6F0" fill-opacity="0.45"/>
+  <g opacity="0.96">
+    <rect x="170" y="422" width="102" height="300" rx="48" transform="rotate(-16 170 422)" fill="url(#n1)"/>
+    <rect x="310" y="346" width="110" height="362" rx="52" transform="rotate(-8 310 346)" fill="url(#n2)"/>
+    <rect x="454" y="286" width="118" height="420" rx="58" fill="url(#n3)"/>
+    <rect x="596" y="346" width="110" height="362" rx="52" transform="rotate(8 596 346)" fill="url(#n4)"/>
+    <rect x="720" y="430" width="100" height="292" rx="46" transform="rotate(16 720 430)" fill="url(#n5)"/>
+  </g>
+  <circle cx="332" cy="684" r="18" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="474" cy="628" r="22" fill="#FFF8FF" fill-opacity="0.95"/>
+  <circle cx="618" cy="684" r="18" fill="#FFFFFF" fill-opacity="0.88"/>
+  <defs>
+    <linearGradient id="bg" x1="132" y1="0" x2="774" y2="1098" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFE"/>
+      <stop offset="0.56" stop-color="#F0E6F9"/>
+      <stop offset="1" stop-color="#F8DDE8"/>
+    </linearGradient>
+    <linearGradient id="n1" x1="221" y1="422" x2="221" y2="722" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9DFE8"/>
+    </linearGradient>
+    <linearGradient id="n2" x1="365" y1="346" x2="365" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6D9EF"/>
+    </linearGradient>
+    <linearGradient id="n3" x1="513" y1="286" x2="513" y2="706" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDD2E8"/>
+    </linearGradient>
+    <linearGradient id="n4" x1="651" y1="346" x2="651" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E5D8EE"/>
+    </linearGradient>
+    <linearGradient id="n5" x1="770" y1="430" x2="770" y2="722" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F1E8F6"/>
+    </linearGradient>
+  </defs>
+</svg>

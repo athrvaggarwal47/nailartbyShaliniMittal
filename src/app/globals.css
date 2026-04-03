@@ -1,26 +1,189 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff8fb;
+  --foreground: #2b1f2d;
+  --muted: #6d5b6e;
+  --card: rgba(255, 255, 255, 0.72);
+  --card-strong: rgba(255, 255, 255, 0.92);
+  --border: rgba(191, 145, 177, 0.24);
+  --shadow: 0 24px 60px rgba(133, 77, 117, 0.15);
+  --shadow-strong: 0 32px 70px rgba(139, 77, 112, 0.22);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-cormorant);
+  --font-script: var(--font-great-vibes);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-manrope), sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 206, 230, 0.7), transparent 34%),
+    radial-gradient(circle at top right, rgba(214, 198, 255, 0.56), transparent 30%),
+    radial-gradient(circle at bottom center, rgba(255, 218, 195, 0.52), transparent 40%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.dark {
+  --background: #140f17;
+  --foreground: #f8edf4;
+  --muted: #c8b2c7;
+  --card: rgba(33, 25, 37, 0.66);
+  --card-strong: rgba(28, 21, 31, 0.88);
+  --border: rgba(255, 215, 235, 0.12);
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+  --shadow-strong: 0 32px 72px rgba(0, 0, 0, 0.44);
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background: rgba(246, 182, 210, 0.55);
+}
+
+.gradient-mesh {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 216, 233, 0.6), transparent 26%),
+    radial-gradient(circle at 82% 14%, rgba(210, 193, 255, 0.45), transparent 26%),
+    radial-gradient(circle at 50% 82%, rgba(255, 213, 194, 0.45), transparent 32%);
+}
+
+.glass-panel {
+  background: var(--card);
+  backdrop-filter: blur(22px);
+  box-shadow: var(--shadow);
+}
+
+.glass-panel-strong {
+  background: var(--card-strong);
+  backdrop-filter: blur(24px);
+  box-shadow: var(--shadow-strong);
+}
+
+.headline {
+  font-family: var(--font-cormorant), serif;
+}
+
+.script-font {
+  font-family: var(--font-great-vibes), cursive;
+}
+
+.muted-copy {
+  color: var(--muted);
+}
+
+.text-gradient {
+  background-image: linear-gradient(120deg, #e88cb7 0%, #aa93f7 42%, #ffb58e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.soft-border {
+  border: 1px solid var(--border);
+}
+
+.btn-primary {
+  background-image: linear-gradient(135deg, #f0a3c4 0%, #c49af8 55%, #f6bc9b 100%);
+  color: #fff;
+  box-shadow: 0 18px 38px rgba(219, 146, 184, 0.35);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.28);
+  color: var(--foreground);
+  backdrop-filter: blur(16px);
+}
+
+.hero-orb {
+  animation: floatOrb 8s ease-in-out infinite;
+  filter: blur(6px);
+}
+
+.input-base,
+.textarea-base,
+.select-base {
+  width: 100%;
+  border-radius: 1.25rem;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.6);
+  padding: 0.95rem 1rem;
+  color: var(--foreground);
+  outline: none;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+html.dark .input-base,
+html.dark .textarea-base,
+html.dark .select-base {
+  background: rgba(27, 22, 32, 0.8);
+}
+
+.input-base:focus,
+.textarea-base:focus,
+.select-base:focus {
+  border-color: rgba(224, 145, 195, 0.78);
+  box-shadow: 0 0 0 4px rgba(237, 179, 211, 0.16);
+}
+
+.reveal-enter {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 720ms ease,
+    transform 720ms ease;
+}
+
+.intro-ring {
+  animation: pulseRing 2.6s ease-in-out infinite;
+}
+
+.ambient-grid {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@keyframes floatOrb {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-18px) scale(1.04);
+  }
+}
+
+@keyframes pulseRing {
+  0%,
+  100% {
+    transform: scale(0.98);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 1;
+  }
 }

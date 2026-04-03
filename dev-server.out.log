@@ -1,0 +1,26 @@
+
+> nailart@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.16.196.243:3000
+- Environments: .env.local
+✓ Ready in 441ms
+
+ GET /cart 200 in 435ms (next.js: 162ms, application-code: 273ms)
+ GET / 200 in 443ms (next.js: 33ms, application-code: 409ms)
+ GET / 200 in 53ms (next.js: 4ms, application-code: 49ms)
+ GET / 200 in 39ms (next.js: 3ms, application-code: 36ms)
+ GET / 200 in 96ms (next.js: 10ms, application-code: 86ms)
+  Reload env: .env.local
+ GET / 200 in 181ms (next.js: 45ms, application-code: 136ms)
+ GET / 200 in 46ms (next.js: 4ms, application-code: 42ms)
+ GET / 200 in 319ms (next.js: 79ms, application-code: 240ms)
+ GET / 200 in 579ms (next.js: 5ms, application-code: 573ms)
+ GET /cart 200 in 202ms (next.js: 96ms, application-code: 106ms)
+ GET / 200 in 1065ms (next.js: 4ms, application-code: 1061ms)
+ GET /shop/rose-quartz-veil 200 in 1745ms (next.js: 804ms, application-code: 940ms)
+ GET /cart 200 in 22ms (next.js: 3ms, application-code: 19ms)
+ POST /api/orders 400 in 341ms (next.js: 312ms, application-code: 28ms)
+ POST /api/orders 500 in 2.2s (next.js: 4ms, application-code: 2.2s)

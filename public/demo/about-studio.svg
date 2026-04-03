@@ -1,0 +1,26 @@
+<svg width="960" height="1200" viewBox="0 0 960 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1200" rx="56" fill="url(#bg)"/>
+  <circle cx="224" cy="206" r="172" fill="#FFE3ED" fill-opacity="0.72"/>
+  <circle cx="720" cy="280" r="190" fill="#E7D6FF" fill-opacity="0.5"/>
+  <rect x="138" y="222" width="684" height="756" rx="42" fill="#FFF9FD" fill-opacity="0.82"/>
+  <rect x="198" y="316" width="562" height="478" rx="34" fill="url(#table)"/>
+  <rect x="248" y="378" width="146" height="196" rx="30" fill="#FAD2E3"/>
+  <rect x="422" y="354" width="116" height="242" rx="28" fill="#F6E6FF"/>
+  <rect x="568" y="402" width="132" height="172" rx="26" fill="#FFE4D4"/>
+  <rect x="248" y="626" width="116" height="120" rx="24" fill="#FFFFFF"/>
+  <rect x="394" y="638" width="146" height="108" rx="24" fill="#FFF5FA"/>
+  <rect x="572" y="620" width="128" height="128" rx="24" fill="#FFFFFF"/>
+  <path d="M254 874H706" stroke="#DDB3C6" stroke-width="12" stroke-linecap="round"/>
+  <text x="480" y="1028" fill="#7A4E67" font-family="Georgia, serif" font-size="54" text-anchor="middle">Family-run beauty studio</text>
+  <defs>
+    <linearGradient id="bg" x1="102" y1="26" x2="812" y2="1188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7FB"/>
+      <stop offset="0.54" stop-color="#F2D7E6"/>
+      <stop offset="1" stop-color="#E7D7FF"/>
+    </linearGradient>
+    <linearGradient id="table" x1="198" y1="316" x2="760" y2="794" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFE"/>
+      <stop offset="1" stop-color="#F8EEF5"/>
+    </linearGradient>
+  </defs>
+</svg>

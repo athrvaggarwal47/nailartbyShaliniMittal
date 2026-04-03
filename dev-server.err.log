@@ -1,0 +1,153 @@
+⨯ Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Uncaught Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+⨯ Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+[browser] Uncaught Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+⨯ Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+⨯ Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+[browser] Uncaught Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+⨯ Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+⨯ Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+[browser] Uncaught Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+[db] Falling back to demo mode for reads. Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+[db] Falling back to demo mode for reads. Error: querySrv ECONNREFUSED _mongodb._tcp.nailart.jwrxgdt.mongodb.net
+    at ignore-listed frames {
+  errno: undefined,
+  code: 'ECONNREFUSED',
+  syscall: 'querySrv',
+  hostname: '_mongodb._tcp.nailart.jwrxgdt.mongodb.net',
+  digest: '755262023'
+}
+[db] Falling back to demo mode for reads. MongoServerError: bad auth : Authentication failed.
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : Authentication failed.',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 0
+}
+[db] Falling back to demo mode for reads. MongoServerError: bad auth : Authentication failed.
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : Authentication failed.',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 0
+}
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[db] Falling back to demo mode for reads. MongoServerError: bad auth : Authentication failed.
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : Authentication failed.',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 1
+}
+[db] Falling back to demo mode for reads. MongoServerError: bad auth : Authentication failed.
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : Authentication failed.',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 1
+}
+[db] Falling back to demo mode for reads. MongoNetworkError: 0C3F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:916:SSL alert number 80
+
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'SystemOverloadedError', 'RetryableError' },
+  beforeHandshake: false,
+  connectionGeneration: 1,
+  [cause]: [Error: 0C3F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:openssl\ssl\record\rec_layer_s3.c:916:SSL alert number 80
+  ] {
+    library: 'SSL routines',
+    reason: 'tlsv1 alert internal error',
+    code: 'ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR'
+  }
+}
+[db] Falling back to demo mode for reads. MongoServerError: bad auth : Authentication failed.
+    at ignore-listed frames {
+  errorLabelSet: Set(2) { 'HandshakeError', 'ResetPool' },
+  errorResponse: {
+    ok: 0,
+    errmsg: 'bad auth : Authentication failed.',
+    code: 8000,
+    codeName: 'AtlasError'
+  },
+  ok: 0,
+  code: 8000,
+  codeName: 'AtlasError',
+  connectionGeneration: 3
+}

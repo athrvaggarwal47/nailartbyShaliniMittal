@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lustre Press
 
-## Getting Started
+A premium press-on nails storefront built with Next.js 16, React 19, MongoDB, Cloudinary uploads, and a secure admin dashboard.
 
-First, run the development server:
+## What is included
+
+- Luxe storefront with landing page, shop, product detail, cart, and about page
+- Light and dark mode toggle
+- Session-based admin login
+- Admin dashboard for creating, editing, deleting, and uploading product images
+- MongoDB-backed order storage
+- Dashboard alerts for new orders
+- Mobile-friendly responsive design
+- Demo product data and local SVG visuals so the site still looks polished before production assets are added
+
+## Stack
+
+- Next.js App Router
+- React 19
+- Tailwind CSS 4
+- MongoDB with Mongoose
+- Cloudinary for image uploads
+- `jose` for signed admin sessions
+- `zod` for backend validation
+
+## Getting started
+
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Copy the environment file:
+
+```bash
+cp .env.example .env.local
+```
+
+3. Generate a password hash for the admin account:
+
+```bash
+npm run admin:hash -- "your-admin-password"
+```
+
+4. Add the hash and your other credentials to `.env.local`.
+
+5. Start the app:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Required environment variables
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```env
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+MONGODB_URI=
+SESSION_SECRET=
+ADMIN_EMAIL=
+ADMIN_PASSWORD_HASH=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Seeding demo products
 
-## Learn More
+Once MongoDB is configured, you can seed the included demo catalog:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run db:seed
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- If `MONGODB_URI` is missing, the storefront will still render demo products, but checkout and admin product saves stay disabled.
+- If Cloudinary is not configured, the admin panel still works with manual image URLs.
+- Admin orders create dashboard alerts automatically.
 
-## Deploy on Vercel
+## Verification
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The current build has been verified with:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npm run build
+```
