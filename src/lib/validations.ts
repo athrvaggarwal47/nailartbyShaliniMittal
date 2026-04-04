@@ -14,7 +14,7 @@ export const productSchema = z.object({
     .min(12, "Short description must be at least 12 characters."),
   description: z.string().trim().min(24, "Description must be at least 24 characters."),
   sizeOptions: z.array(sizeEnum).min(1, "Choose at least one size option."),
-  images: z.array(z.string().trim().url()).min(1, "At least one image is required."),
+  images: z.array(z.string().trim()).min(1, "At least one image is required."),
   details: z.array(z.string().trim().min(3)).min(2, "Add at least two detail bullets."),
   featured: z.boolean().optional().default(false),
   newArrival: z.boolean().optional().default(false),

@@ -8,6 +8,7 @@ import type {
   ProductRecord,
 } from "@/lib/types";
 import { isDbConfigured, slugify } from "@/lib/utils";
+import { sendOrderWhatsApp } from "@/lib/whatsapp";
 import { AlertModel } from "@/models/Alert";
 import { OrderModel } from "@/models/Order";
 import { ProductModel } from "@/models/Product";
@@ -217,7 +218,13 @@ export async function createOrder(input: Pick<OrderRecord, "customer" | "items">
     read: false,
   });
 
-  return serializeOrder(order.toObject() as never);
+  const serialized = serializeOrder(order.toObject() as never);
+
+  // Fire-and-forget: WhatsApp notification.
+  // Failure here never fails the order — it's logged in the server console.
+  sendOrderWhatsApp(serialized).catch(() => {});
+
+  return serialized;
 }
 
 export async function getDashboardData(): Promise<DashboardData> {

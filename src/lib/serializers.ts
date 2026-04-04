@@ -29,7 +29,15 @@ export function serializeOrder(order: IdLike & Record<string, unknown>): OrderRe
   return {
     _id: order._id.toString(),
     customer: order.customer as OrderRecord["customer"],
-    items: order.items as OrderRecord["items"],
+    items: (order.items as any[]).map((item) => ({
+      productId: String(item.productId),
+      slug: String(item.slug),
+      name: String(item.name),
+      image: String(item.image),
+      price: Number(item.price),
+      size: item.size as any,
+      quantity: Number(item.quantity),
+    })),
     subtotal: Number(order.subtotal),
     total: Number(order.total),
     status: order.status as OrderRecord["status"],
