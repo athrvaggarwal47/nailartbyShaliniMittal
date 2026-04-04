@@ -4,6 +4,16 @@ type IdLike = {
   _id: { toString(): string };
 };
 
+type OrderItemLike = {
+  productId: unknown;
+  slug: unknown;
+  name: unknown;
+  image: unknown;
+  price: unknown;
+  size: OrderRecord["items"][number]["size"];
+  quantity: unknown;
+};
+
 export function serializeProduct(product: IdLike & Record<string, unknown>): ProductRecord {
   return {
     _id: product._id.toString(),
@@ -26,18 +36,20 @@ export function serializeProduct(product: IdLike & Record<string, unknown>): Pro
 }
 
 export function serializeOrder(order: IdLike & Record<string, unknown>): OrderRecord {
+  const items = ((order.items as OrderItemLike[] | undefined) ?? []).map((item) => ({
+    productId: String(item.productId),
+    slug: String(item.slug),
+    name: String(item.name),
+    image: String(item.image),
+    price: Number(item.price),
+    size: item.size,
+    quantity: Number(item.quantity),
+  }));
+
   return {
     _id: order._id.toString(),
     customer: order.customer as OrderRecord["customer"],
-    items: (order.items as any[]).map((item) => ({
-      productId: String(item.productId),
-      slug: String(item.slug),
-      name: String(item.name),
-      image: String(item.image),
-      price: Number(item.price),
-      size: item.size as any,
-      quantity: Number(item.quantity),
-    })),
+    items,
     subtotal: Number(order.subtotal),
     total: Number(order.total),
     status: order.status as OrderRecord["status"],

@@ -25,6 +25,12 @@ if (!global.mongooseCache) {
 }
 
 export async function dbConnect() {
+  const uri = env.MONGODB_URI;
+
+  if (!uri) {
+    throw new Error("MONGODB_URI is not configured.");
+  }
+
   // Return the cached connection if it exists.
   if (global.mongooseCache?.conn) {
     return global.mongooseCache.conn;
@@ -32,7 +38,7 @@ export async function dbConnect() {
 
   // Kick off a new connection promise only if one isn't already pending.
   if (!global.mongooseCache?.promise) {
-    global.mongooseCache!.promise = mongoose.connect(env.MONGODB_URI, {
+    global.mongooseCache!.promise = mongoose.connect(uri, {
       // Don't buffer operations while connecting — fail fast to surface issues.
       bufferCommands: false,
       // Give up after 10 s if Atlas is unreachable (e.g. IP not whitelisted).
