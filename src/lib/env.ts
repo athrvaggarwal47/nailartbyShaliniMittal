@@ -17,20 +17,22 @@ const envSchema = z.object({
   // Next.js public URL (used for absolute links in emails, etc.)
   NEXT_PUBLIC_APP_URL: z.string().url().default("http://localhost:3000"),
 
-  // MongoDB Atlas connection string — must be mongodb+srv:// format
+  // MongoDB Atlas connection string (optional — storefront can fall back to demo data)
   MONGODB_URI: z
     .string()
-    .min(1, "MONGODB_URI is required. Add it to .env.local.")
+    .optional()
+    .or(z.literal(""))
     .refine(
-      (v) => v.startsWith("mongodb://") || v.startsWith("mongodb+srv://"),
+      (v) => !v || v.startsWith("mongodb://") || v.startsWith("mongodb+srv://"),
       "MONGODB_URI must start with mongodb:// or mongodb+srv://",
     ),
 
-  // Admin login identifier (email address)
+  // Admin login identifier (email or username)
   ADMIN_EMAIL: z
     .string()
-    .email("ADMIN_EMAIL must be a valid email address.")
-    .optional(),
+    .min(1, "ADMIN_EMAIL cannot be empty.")
+    .optional()
+    .or(z.literal("")),
 
   // bcrypt hash of the admin password — generate with: npm run admin:hash
   ADMIN_PASSWORD_HASH: z.string().min(1).optional(),
@@ -76,7 +78,7 @@ function validateEnv() {
 
     throw new Error(
       `\n\n🚫 Environment variable validation failed:\n${missing}\n\n` +
-        `Fix these in your .env.local file and restart the dev server.\n`,
+        `Fix these in your Vercel environment variables or .env.local and restart/redeploy.\n`,
     );
   }
 
