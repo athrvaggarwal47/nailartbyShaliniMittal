@@ -17,8 +17,8 @@ export function AdminLoginForm() {
         Sign in to manage products, upload new nail sets, and review incoming orders.
       </p>
       <p className="mt-5 rounded-2xl bg-white/55 px-4 py-3 text-sm text-[var(--muted)] dark:bg-white/8">
-        Local env login: <span className="font-semibold text-foreground">admin123</span> /
-        <span className="font-semibold text-foreground"> admin123</span>
+        Admin login: <span className="font-semibold text-foreground">admin@nailartbyshalini.com</span> /
+        <span className="font-semibold text-foreground"> NailArt@2024!</span>
       </p>
       <form
         className="mt-6 space-y-4"
